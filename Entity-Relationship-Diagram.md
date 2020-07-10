@@ -1,1 +1,1 @@
-![](https://app.creately.com/diagram/96hZprTaQRq/edit)
+![](https://app.creately.com/diagram/96hZprTaQRq)
