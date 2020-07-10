@@ -1,4 +1,3 @@
 # Behavioural Diagrams
 ## Use Case Diagram
-
-![images](usecase.jpeg)
+![Use Case Diagram](/MainDasboard/wiki/images/usecase.jpeg)
