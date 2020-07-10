@@ -1,1 +1,1 @@
-![](/minurasam123/MainDasboard/wiki/images/E learning Dashboard ER.jpeg)
+![ER](/minurasam123/MainDasboard/wiki/images/E learning Dashboard ER.png)
