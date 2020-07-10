@@ -1,4 +1,4 @@
 # Behavioural Diagrams
 ## Use Case Diagram
 
-![](images/usecase.jpeg)
+![images](usecase.jpeg)
