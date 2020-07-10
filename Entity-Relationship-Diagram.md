@@ -1,1 +1,1 @@
-![](https://i.pinimg.com/750x/55/3d/bf/553dbf5ab01c711d57e5aa4e437c668d.jpg)
+![](/minurasam123/MainDasboard/wiki/images/E learning Dashboard ER.jpeg)
