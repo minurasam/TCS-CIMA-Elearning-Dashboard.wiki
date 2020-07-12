@@ -1,7 +1,7 @@
 # Behavioural Diagrams
 ## Use Case Diagram
-![Use Case Diagram](/minurasam123/MainDashboard/wiki/images/usecase.png)
+![Use Case Diagram](/minurasam123/MainDashboard/wiki/images/Usecase.png)
 
 
 ## Class Diagram
-![](/wiki/minurasam123/MainDashboard/images/usecase.png)
+![](/wiki/minurasam123/MainDashboard/images/E-learning-Dashboard-ER.png)
