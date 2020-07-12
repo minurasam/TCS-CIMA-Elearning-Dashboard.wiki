@@ -4,4 +4,4 @@
 
 
 ## Class Diagram
-![Class Diagram](/wiki/minurasam123/MainDashboard/images/E-learning-Dashboard-ER.png)
+![Class Diagram](/minurasam123/MainDashboard/wiki/images/E-learning-Dashboard-ER.png)
