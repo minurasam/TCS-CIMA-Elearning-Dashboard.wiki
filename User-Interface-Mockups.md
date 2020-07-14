@@ -1,8 +1,8 @@
 ## Admin Dashboard
-![Admin Dashboard](/minurasam123/MainDashboard/wiki/images/admindashboard.png)
+![Admin Dashboard](/minurasam123/MainDashboard/wiki/images/admin-dashboard.png)
 
 ## Student View
-![Student Dashboard](/minurasam123/MainDashboard/wiki/images/Mycourses.png)
+![Student Dashboard](/minurasam123/MainDashboard/wiki/images/My-courses.png)
 
 ## Exams Page
 ![Exam Page](/minurasam123/MainDashboard/wiki/images/exams.png)
