@@ -7,8 +7,9 @@
 ## Exams Page
 ![Exam Page](/minurasam123/MainDashboard/wiki/images/exams.png)
 
-<!-- ![Admin Dashboard](/minurasam123/MainDashboard/wiki/images/admin-dashboard.png)
+## Case Study Examination System UIs
+![Admin Dashboard](/minurasam123/MainDashboard/wiki/images/CaseStudy.png)
 
-![Admin Dashboard](/minurasam123/MainDashboard/wiki/images/admin-dashboard.png)
+![Admin Dashboard](/minurasam123/MainDashboard/wiki/images/CaseStudy1.png)
 
-![Admin Dashboard](/minurasam123/MainDashboard/wiki/images/admin-dashboard.png) -->
+![Admin Dashboard](/minurasam123/MainDashboard/wiki/images/CaseStudy2.png)
